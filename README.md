@@ -145,5 +145,4 @@ Tombol **Ambil foto** menggunakan `<input type="file" accept="image/*" capture="
 - [ ] Periksa Network/Cache Storage: gambar KTP tidak boleh muncul sebagai request atau cache entry.
 
 ## Rilis
-
-Versi 1.0.2 menambahkan PWA Android, manifest, ikon aplikasi, app-shell-only service worker, dukungan input kamera belakang, dan penyempurnaan touch/mobile layout.
+Download [here](https://github.com/Niwalk/WatermarkIn/releases/download/Prototype/WatermarkIn-Setup-1.0.2.exe)
